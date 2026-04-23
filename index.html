@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Ravikumar P">
+        <meta name="description" content="Race Registration Filling Form Pratices">
+        <title>Race Registration Form</title>
+    </head>
+    <body>
+        <h1>Race Registration!</h1>
+        <main>
+            <form action="/someWhere">
+                <div>
+                <label for="fname">FirstName: </label>
+                <input type="text" id="fname" name="FirstName" placeholder="Enter Your FirstName" required>
+                <label for="lname">LastName: </label>
+                <input type="text" id="lname" name="LastName" placeholder="Enter Your LastName" required>
+                </div>
+                <p>
+                    Select a Race:
+                </p>
+                
+                    <div>
+                <input type="radio" id="funrun" name="run" required>
+                <label for="funrun">Fun Run 5k</label>
+                </div>
+                <div>
+                <input type="radio" id="half" name="run" required>
+                <label for="half">Half Marathon</label>
+                </div>
+                <div>
+                <input type="radio" id="full" name="run" required>
+                <label for="full">Full Marathon</label>
+                </div>
+                
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+                <label for="password">Password: </label>
+                <input type="password" id="password" name="password" placeholder="Enter Your password" required>
+                <div>
+                    <label for="dropdown">Select Age Group</label>
+                    <select name="selectAge" id="dropdown" >
+                        <option value="under18">Under 18</option>
+                        <option value="18to30">18 - 30</option>
+                        <option value="30to55">30 - 55</option>
+                        <option value="55plus">55+</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="submit">Register!</button>
+                </div>
+            </form>
+        </main>
+    </body>
+</html>
